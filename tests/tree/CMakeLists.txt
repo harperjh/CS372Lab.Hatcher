@@ -17,7 +17,7 @@ set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
 set(BUILD_GMOCK OFF CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(googletest)
 
-add_executable(treetests TreeFixture.cpp TreeParentTests.cpp TreeReviewTests.cpp TreeAlgorithmsTests.cpp)
+add_executable(treetests TreeFixture.cpp TreeParentTests.cpp TreeReviewTests.cpp TreeAlgorithmsTests.cpp FringeTests.cpp)
 target_include_directories(treetests PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/../../include/Growing a Tree")
 target_link_libraries(treetests PRIVATE GTest::gtest_main)
 

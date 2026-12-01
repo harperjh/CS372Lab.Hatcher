@@ -178,6 +178,9 @@ public:
     //
     bool isEmpty() const { return !_root; }
 
+    // A leaf is a non-empty node with no children.
+    bool isLeaf() const { return _root && !_root->_lft && !_root->_rgt; }
+
     // O(1): each node stores the size of its subtree.
     std::size_t size() const { return sizeOf(_root); }
 
